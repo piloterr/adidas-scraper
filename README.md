@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Adidas Product API](#adidas-product-api) | `/v2/adidas/product` | 2 | Read an adidas.fr product, including the selling price and the sizes shown on the page. |
-| [Adidas Search API](#adidas-search-api) | `/v2/adidas/search` | 2 | Search adidas.fr by keyword and return product cards with the current selling price. |
+| [Adidas Product API](#adidas-product-api) | `/v2/adidas/product` | 200 | Read an adidas.fr product, including the selling price and the sizes shown on the page. |
+| [Adidas Search API](#adidas-search-api) | `/v2/adidas/search` | 200 | Search adidas.fr by keyword and return product cards with the current selling price. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read an adidas.fr product, including the selling price and the sizes shown on the page.
 
-`GET | POST https://api.piloterr.com/v2/adidas/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/adidas/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -254,7 +254,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search adidas.fr by keyword and return product cards with the current selling price.
 
-`GET | POST https://api.piloterr.com/v2/adidas/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/adidas/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -442,7 +442,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/adidas/product` **2**, `/v2/adidas/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/adidas/product` **200**, `/v2/adidas/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Adidas API return?
 
